@@ -1,0 +1,12 @@
+# XAMPP / system files
+/opt/
+/vendor/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
+# Test files (IMPORTANT)
+test.php
